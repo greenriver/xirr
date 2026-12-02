@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived — no longer used by Green River.** This fork existed only to patch issues hit while upgrading Ruby. INREV has since moved to [`fast_xirr`](https://github.com/fintual-oss/fast-xirr), so this repository is no longer maintained.
+
 [![Build Status](https://travis-ci.org/tubedude/xirr.svg)](https://travis-ci.org/tubedude/xirr)[![Coverage Status](https://coveralls.io/repos/tubedude/xirr/badge.svg?branch=master)](https://coveralls.io/r/tubedude/xirr?branch=master)[![Code Climate](https://codeclimate.com/github/tubedude/xirr/badges/gpa.svg)](https://codeclimate.com/github/tubedude/xirr)
 
 ## NOTE
